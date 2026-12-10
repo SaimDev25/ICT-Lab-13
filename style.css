@@ -1,0 +1,150 @@
+body{
+    font-family: "Exo 2", sans-serif;
+    margin: 0px;
+}
+
+.hero{
+    gap: 20px;
+    color: #fff;
+    padding: 60px;
+    min-height: 85vh;
+    background-image: url(porsche.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+}
+
+.hero-2{
+    background-image: url(gts.png);
+    gap: 20px;
+    color: #fff;
+    padding: 60px;
+    min-height: 85vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+
+}
+
+h1{
+    font-size: 75px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 35px;
+    width: 30%;
+    margin: 0px;
+}
+
+button{
+    font-family: "Exo 2", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #0550c933;
+    backdrop-filter: blur(2px);
+    cursor: pointer;
+    padding: 15px 15px 15px 15px;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #ffffff21;
+}
+
+h2{
+    font-size: 45px;
+    font-weight: 400;
+    margin: 0px;
+    text-align: center;
+}
+
+.below_hero{
+    gap: 20px;
+    color: #fff;
+    padding: 60px 10px 60px 10px;
+    background-color: #001225;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tables{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+
+table{
+    min-width: 450px;
+    border: 1px solid #ffffff22;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff0a;
+    box-shadow: 0 5px 20px #073b7b66;
+}
+
+th{
+    padding: 16px 24px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+    color: #8fb4ff;
+    border-bottom: 1px solid #ffffff14;
+}
+
+td{
+    padding: 16px 24px;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: right;
+    color: #fff;
+    border-bottom: 1px solid #ffffff14;
+}
+
+th[colspan]{
+    padding: 20px;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, #0550c9, #0a2a66);
+    border-bottom: none;
+}
+
+tr{
+    transition: 0.3s;
+}
+
+tr:hover{
+    background-color: #0550c926;
+}
+
+.subheading{
+    font-size: 18px;
+    line-height: 29px;
+    width: 70%;
+    text-align: center;
+    color: #bebcbc;
+    
+}
